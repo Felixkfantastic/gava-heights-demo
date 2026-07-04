@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Mid Room at Gava Heights Kampala — 80,000 UGX per night. Spacious comfort with private bathroom on Kyabakadde Road."/>
+<title>Mid Room 80k | Gava Heights Kampala</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{--gold:#E8A020;--gold-light:#F5C14E;--white:#FFFFFF;--dark:#06080F;--dark2:#0A0E1A;--blue:#5BA4CF;--blue-light:#89C4E8;--glass-border:rgba(91,164,207,0.15);}
+html{scroll-behavior:smooth;cursor:none;}
+body{background:var(--dark);color:var(--white);font-family:'Inter',sans-serif;overflow-x:hidden;}
+::-webkit-scrollbar{width:3px;}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:10px;}
+.cursor{position:fixed;width:10px;height:10px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:99999;transform:translate(-50%,-50%);}
+.cursor-follower{position:fixed;width:36px;height:36px;border:1px solid rgba(232,160,32,0.5);border-radius:50%;pointer-events:none;z-index:99998;transform:translate(-50%,-50%);transition:all 0.12s ease;}
+.cursor.expand{transform:translate(-50%,-50%) scale(3);}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;background:rgba(6,8,15,0.92);backdrop-filter:blur(24px);border-bottom:1px solid var(--glass-border);}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--white);text-decoration:none;letter-spacing:0.08em;}
+.nav-logo span{color:var(--gold);}
+.nav-links{display:flex;gap:40px;list-style:none;align-items:center;}
+.nav-links a{color:rgba(255,255,255,0.65);text-decoration:none;font-size:0.78rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;transition:color 0.3s;}
+.nav-links a:hover{color:var(--white);}
+.nav-cta{background:transparent !important;border:1px solid var(--gold) !important;color:var(--gold) !important;padding:10px 24px !important;border-radius:2px !important;transition:all 0.3s !important;}
+.nav-cta:hover{background:var(--gold) !important;color:var(--dark) !important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+.hamburger span{width:24px;height:1px;background:var(--white);}
+.mobile-menu{position:fixed;inset:0;background:rgba(6,8,15,0.98);backdrop-filter:blur(24px);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;opacity:0;pointer-events:none;transition:opacity 0.4s;}
+.mobile-menu.open{opacity:1;pointer-events:all;}
+.mobile-menu a{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--white);text-decoration:none;transition:color 0.3s;}
+.mobile-menu a:hover{color:var(--gold);}
+.mobile-close{position:absolute;top:28px;right:6%;font-size:1.5rem;color:rgba(255,255,255,0.5);cursor:pointer;background:none;border:none;}
+.room-hero{height:100vh;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:0 6% 80px;}
+.room-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(0.5);}
+.room-hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,8,15,1) 0%,rgba(6,8,15,0.3) 60%,transparent 100%);}
+.room-hero-content{position:relative;z-index:2;max-width:1200px;width:100%;}
+.breadcrumb{font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:20px;display:block;}
+.breadcrumb a{color:rgba(255,255,255,0.35);text-decoration:none;transition:color 0.3s;}
+.breadcrumb a:hover{color:var(--gold);}
+.room-hero-tier{font-size:0.7rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:block;opacity:0;}
+.room-hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(3.5rem,8vw,7rem);font-weight:300;line-height:0.95;margin-bottom:24px;opacity:0;transform:translateY(40px);}
+.room-hero-title em{font-style:italic;color:var(--gold);}
+.room-hero-price{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(255,255,255,0.7);opacity:0;}
+.room-hero-price strong{color:var(--gold);}
+.room-main{max-width:1300px;margin:0 auto;padding:80px 6%;display:grid;grid-template-columns:1fr 380px;gap:60px;align-items:start;}
+.gallery-main{width:100%;height:520px;overflow:hidden;border-radius:2px;margin-bottom:4px;cursor:pointer;position:relative;}
+.gallery-main img,.gallery-main video{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s ease;}
+.gallery-main:hover img,.gallery-main:hover video{transform:scale(1.03);}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;}
+.gallery-thumb{height:140px;overflow:hidden;cursor:pointer;border-radius:2px;position:relative;}
+.gallery-thumb img,.gallery-thumb video{width:100%;height:100%;object-fit:cover;display:block;transition:all 0.4s ease;filter:brightness(0.65);}
+.gallery-thumb:hover img,.gallery-thumb:hover video,.gallery-thumb.active img,.gallery-thumb.active video{filter:brightness(1);}
+.gallery-thumb.active img,.gallery-thumb.active video{outline:2px solid var(--gold);}
+.play-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;background:rgba(232,160,32,0.85);border-radius:50%;display:flex;align-items:center;justify-content:center;pointer-events:none;}
+.play-icon svg{width:14px;height:14px;fill:white;margin-left:2px;}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.95);z-index:9999;display:none;align-items:center;justify-content:center;}
+.lightbox.open{display:flex;}
+.lightbox-media{max-width:90vw;max-height:90vh;border-radius:2px;}
+.lightbox-close{position:absolute;top:24px;right:30px;font-size:2rem;color:rgba(255,255,255,0.6);cursor:pointer;background:none;border:none;}
+.room-info-section{margin-top:60px;}
+.section-label{font-size:0.68rem;font-weight:500;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:block;}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:400;line-height:1.1;margin-bottom:20px;}
+.section-title em{font-style:italic;color:var(--blue-light);}
+.divider{width:40px;height:1px;background:var(--gold);margin-bottom:36px;}
+.room-desc p{font-size:0.95rem;color:rgba(255,255,255,0.55);line-height:1.95;margin-bottom:18px;font-weight:300;}
+.room-desc p strong{color:var(--white);font-weight:400;}
+.amenities-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:40px;}
+.amenity{background:var(--dark2);padding:24px 20px;border:1px solid var(--glass-border);text-align:center;transition:border-color 0.3s;}
+.amenity:hover{border-color:rgba(232,160,32,0.3);}
+.amenity-icon{font-size:1.5rem;display:block;margin-bottom:10px;}
+.amenity-name{font-size:0.78rem;color:rgba(255,255,255,0.6);letter-spacing:0.05em;}
+.room-sidebar{position:sticky;top:100px;}
+.sidebar-card{background:var(--dark2);border:1px solid var(--glass-border);border-radius:2px;overflow:hidden;}
+.sidebar-card-header{padding:32px 30px;border-bottom:1px solid var(--glass-border);}
+.sidebar-tier{font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:block;}
+.sidebar-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:400;margin-bottom:4px;}
+.sidebar-card-body{padding:28px 30px;}
+.price-display{margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid var(--glass-border);}
+.price-amount{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:400;color:var(--gold);line-height:1;}
+.price-unit{font-size:0.72rem;color:rgba(255,255,255,0.35);letter-spacing:0.1em;text-transform:uppercase;display:block;margin-top:6px;}
+.sidebar-specs{display:flex;flex-direction:column;gap:14px;margin-bottom:28px;}
+.sidebar-spec{display:flex;align-items:center;gap:12px;font-size:0.85rem;color:rgba(255,255,255,0.55);}
+.sidebar-spec-icon{font-size:1rem;width:20px;text-align:center;}
+.btn-wa-full{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:18px;background:#25D366;color:white;text-decoration:none;border-radius:2px;font-weight:600;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;transition:all 0.3s;margin-bottom:10px;}
+.btn-wa-full:hover{background:#1fba58;}
+.btn-wa-full svg{width:18px;height:18px;fill:white;}
+.btn-call-full{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;background:transparent;color:rgba(255,255,255,0.6);text-decoration:none;border-radius:2px;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.15);transition:all 0.3s;}
+.btn-call-full:hover{border-color:var(--white);color:var(--white);}
+.sidebar-note{font-size:0.75rem;color:rgba(255,255,255,0.25);text-align:center;margin-top:16px;line-height:1.7;}
+.other-rooms{padding:80px 6%;background:var(--dark2);}
+.other-rooms-inner{max-width:1300px;margin:0 auto;}
+.other-rooms-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px;margin-top:50px;}
+.other-card{position:relative;overflow:hidden;text-decoration:none;display:block;}
+.other-card-img{width:100%;height:300px;object-fit:cover;display:block;transition:transform 0.6s ease;filter:brightness(0.65);}
+.other-card:hover .other-card-img{transform:scale(1.05);filter:brightness(0.8);}
+.other-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,8,15,0.9) 0%,transparent 60%);}
+.other-card-body{position:absolute;bottom:0;left:0;right:0;padding:28px;}
+.other-card-tier{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;display:block;}
+.other-card-name{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;color:var(--white);}
+.other-card-price{font-size:0.8rem;color:rgba(255,255,255,0.45);margin-top:6px;}
+.float-wa{position:fixed;bottom:32px;right:32px;z-index:998;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 24px rgba(37,211,102,0.35);animation:waPulse 3s infinite;}
+.float-wa svg{width:26px;height:26px;fill:white;}
+.float-wa:hover{animation:none;transform:scale(1.1);}
+@keyframes waPulse{0%,100%{box-shadow:0 4px 24px rgba(37,211,102,0.35);}50%{box-shadow:0 4px 50px rgba(37,211,102,0.6),0 0 0 12px rgba(37,211,102,0.06);}}
+footer{background:var(--dark);border-top:1px solid var(--glass-border);padding:50px 6% 30px;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.footer-copy{font-size:0.78rem;color:rgba(255,255,255,0.2);}
+.footer-links{display:flex;gap:24px;}
+.footer-links a{font-size:0.78rem;color:rgba(255,255,255,0.35);text-decoration:none;transition:color 0.3s;}
+.footer-links a:hover{color:var(--gold);}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.8s ease,transform 0.8s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.delay-2{transition-delay:0.2s;}
+@media(max-width:1024px){.room-main{grid-template-columns:1fr;}.room-sidebar{position:static;}}
+@media(max-width:768px){.nav-links{display:none;}.hamburger{display:flex;}.gallery-grid{grid-template-columns:repeat(2,1fr);}.amenities-grid{grid-template-columns:repeat(2,1fr);}.other-rooms-grid{grid-template-columns:1fr;}html{cursor:auto;}.cursor,.cursor-follower{display:none;}}
+</style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="rooms.html">Rooms</a><a href="contact.html">Find Us</a>
+  <a href="https://wa.me/256760110998" style="color:var(--gold)">Book Now</a>
+</div>
+<nav>
+  <a href="index.html" class="nav-logo">Gava <span>Heights</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+    <li><a href="rooms.html">Rooms</a></li><li><a href="contact.html">Find Us</a></li>
+    <li><a href="https://wa.me/256760110998" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="room-hero">
+  <video autoplay muted loop playsinline>
+    <source src="assets/videos/80k-1.mp4" type="video/mp4"/>
+  </video>
+  <div class="room-hero-overlay"></div>
+  <div class="room-hero-content">
+    <span class="breadcrumb"><a href="index.html">Home</a> / <a href="rooms.html">Rooms</a> / Mid Room</span>
+    <span class="room-hero-tier" id="heroTier">Mid Room</span>
+    <h1 class="room-hero-title" id="heroTitle">More space.<br/>More <em>comfort.</em></h1>
+    <p class="room-hero-price" id="heroPrice">From <strong>80,000 UGX</strong> / night</p>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">✕</button>
+  <img class="lightbox-media" id="lightboxImg" src="" alt="" style="display:none"/>
+  <video class="lightbox-media" id="lightboxVid" controls style="display:none"></video>
+</div>
+
+<div class="room-main">
+  <div>
+    <div class="gallery-section reveal">
+      <div class="gallery-main" id="galleryMain" onclick="openLightbox(currentMedia,currentType)">
+        <img src="assets/images/100k-7.jpg" alt="Mid Room 80k"/>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-thumb active" onclick="switchMedia('assets/images/100k-7.jpg','img',this)">
+          <img src="assets/images/100k-7.jpg" alt="Mid Room"/>
+        </div>
+        <div class="gallery-thumb" onclick="switchMedia('assets/images/100k-6.jpg','img',this)">
+          <img src="assets/images/100k-6.jpg" alt="Mid Room view 2"/>
+        </div>
+        <div class="gallery-thumb" onclick="switchMedia('assets/videos/80k-1.mp4','video',this)">
+          <video src="assets/videos/80k-1.mp4" muted style="width:100%;height:100%;object-fit:cover;"></video>
+          <div class="play-icon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="gallery-thumb" onclick="switchMedia('assets/videos/80k-bath.mp4','video',this)">
+          <video src="assets/videos/80k-bath.mp4" muted style="width:100%;height:100%;object-fit:cover;"></video>
+          <div class="play-icon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="room-info-section reveal">
+      <span class="section-label">Mid Room</span>
+      <h2 class="section-title">The step up you <em>deserve</em></h2>
+      <div class="divider"></div>
+      <div class="room-desc">
+        <p>The 80k room is where <strong>comfort gets serious.</strong> More space, bolder lighting, and a bathroom that you'll actually want to spend time in. This is the sweet spot — not basic, not over the top, just genuinely good.</p>
+        <p>Mood ceiling lights set the atmosphere the moment you walk in. The bed is big, the bedding is fresh, and the branded Gava Heights pillows tell you this place takes itself seriously. <strong>Your private bathroom comes with hot water, a proper shower, and everything clean and ready.</strong></p>
+        <p>Whether you're here for a night or a few days, the 80k room gives you everything you need to fully switch off from Kampala and be present in your own space.</p>
+      </div>
+      <div class="amenities-grid">
+        <div class="amenity"><span class="amenity-icon">📶</span><span class="amenity-name">Free WiFi</span></div>
+        <div class="amenity"><span class="amenity-icon">🍳</span><span class="amenity-name">Breakfast Included</span></div>
+        <div class="amenity"><span class="amenity-icon">🚿</span><span class="amenity-name">Private Bathroom</span></div>
+        <div class="amenity"><span class="amenity-icon">📺</span><span class="amenity-name">Flat Screen TV</span></div>
+        <div class="amenity"><span class="amenity-icon">❄️</span><span class="amenity-name">Ceiling Fan</span></div>
+        <div class="amenity"><span class="amenity-icon">💡</span><span class="amenity-name">Mood Lighting</span></div>
+        <div class="amenity"><span class="amenity-icon">🛁</span><span class="amenity-name">Fresh Towels</span></div>
+        <div class="amenity"><span class="amenity-icon">💧</span><span class="amenity-name">Hot Water</span></div>
+        <div class="amenity"><span class="amenity-icon">🔒</span><span class="amenity-name">Private & Secure</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="room-sidebar reveal delay-2">
+    <div class="sidebar-card">
+      <div class="sidebar-card-header">
+        <span class="sidebar-tier">Mid Room</span>
+        <h3 class="sidebar-name">Book This Room</h3>
+      </div>
+      <div class="sidebar-card-body">
+        <div class="price-display">
+          <div class="price-amount">80,000</div>
+          <span class="price-unit">UGX per night</span>
+        </div>
+        <div class="sidebar-specs">
+          <div class="sidebar-spec"><span class="sidebar-spec-icon">📶</span>Free WiFi included</div>
+          <div class="sidebar-spec"><span class="sidebar-spec-icon">🍳</span>Breakfast included</div>
+          <div class="sidebar-spec"><span class="sidebar-spec-icon">🚿</span>Private bathroom</div>
+          <div class="sidebar-spec"><span class="sidebar-spec-icon">💡</span>Mood ceiling lighting</div>
+          <div class="sidebar-spec"><span class="sidebar-spec-icon">🌙</span>24/7 access</div>
+        </div>
+        <a href="https://wa.me/256760110998?text=Hello%2C%20I'd%20like%20to%20book%20the%20Mid%20Room%20(80k)%20at%20Gava%20Heights.%20Please%20let%20me%20know%20availability." class="btn-wa-full">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Book on WhatsApp
+        </a>
+        <a href="tel:+256760110998" class="btn-call-full">📞 Call to Book</a>
+        <p class="sidebar-note">Quick reply guaranteed. Tell us your preferred date and we'll confirm your room immediately.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="other-rooms">
+  <div class="other-rooms-inner">
+    <span class="section-label">Explore More</span>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:400;">Other rooms you might like</h2>
+    <div class="other-rooms-grid">
+      <a href="room-60k.html" class="other-card">
+        <img src="assets/images/60k-4.jpg" alt="Standard Room" class="other-card-img"/>
+        <div class="other-card-overlay"></div>
+        <div class="other-card-body">
+          <span class="other-card-tier">Standard Room</span>
+          <h3 class="other-card-name">The 60k Room</h3>
+          <p class="other-card-price">From 60,000 UGX / night</p>
+        </div>
+      </a>
+      <a href="room-100k.html" class="other-card">
+        <img src="assets/images/100k-5.jpg" alt="Deluxe Room" class="other-card-img"/>
+        <div class="other-card-overlay"></div>
+        <div class="other-card-body">
+          <span class="other-card-tier">Deluxe Room</span>
+          <h3 class="other-card-name">The 100k Room</h3>
+          <p class="other-card-price">From 100,000 UGX / night</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Gava Heights, Kampala. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="about.html">About</a><a href="contact.html">Find Us</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/256760110998" class="float-wa" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script>
+const cursor=document.getElementById('cursor'),follower=document.getElementById('cursorFollower');
+let mx=0,my=0,fx=0,fy=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px';});
+function af(){fx+=(mx-fx)*0.1;fy+=(my-fy)*0.1;follower.style.left=fx+'px';follower.style.top=fy+'px';requestAnimationFrame(af);}af();
+document.querySelectorAll('a,button').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('expand'));el.addEventListener('mouseleave',()=>cursor.classList.remove('expand'));});
+document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('open'));
+document.getElementById('mobileClose').addEventListener('click',()=>document.getElementById('mobileMenu').classList.remove('open'));
+gsap.to('#heroTier',{opacity:1,duration:0.7,delay:0.4});
+gsap.to('#heroTitle',{opacity:1,y:0,duration:1,delay:0.6,ease:'power3.out'});
+gsap.to('#heroPrice',{opacity:1,duration:0.7,delay:1});
+let currentMedia='assets/images/100k-7.jpg',currentType='img';
+const mainWrap=document.getElementById('galleryMain');
+function switchMedia(src,type,thumb){
+  currentMedia=src;currentType=type;
+  document.querySelectorAll('.gallery-thumb').forEach(t=>t.classList.remove('active'));
+  thumb.classList.add('active');
+  mainWrap.innerHTML=type==='img'?`<img src="${src}" alt="Room" style="width:100%;height:100%;object-fit:cover;display:block;"/>`:`<video src="${src}" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>`;
+}
+function openLightbox(src,type){
+  const lb=document.getElementById('lightbox'),img=document.getElementById('lightboxImg'),vid=document.getElementById('lightboxVid');
+  lb.classList.add('open');
+  if(type==='img'){img.src=src;img.style.display='block';vid.style.display='none';}
+  else{vid.src=src;vid.style.display='block';img.style.display='none';vid.play();}
+}
+document.getElementById('lightboxClose').addEventListener('click',()=>{document.getElementById('lightbox').classList.remove('open');document.getElementById('lightboxVid').pause();});
+document.getElementById('lightbox').addEventListener('click',function(e){if(e.target===this){this.classList.remove('open');document.getElementById('lightboxVid').pause();}});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
